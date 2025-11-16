@@ -1,0 +1,66 @@
+    *{
+    margin: 0;
+    padding: 0;
+    block-size:border-box; 
+}
+
+    .box1{
+        color: rgba(255, 0, 0, alpha);
+    }
+
+    .box2{
+        color: hsla(120, 70%, 40%, 0.5);
+    }
+    .box3{
+        color: hsl(240, 100%, 50%);
+    }
+
+    h1{
+        font-size: 40px;
+        font-weight: bold;
+        text-transform: uppercase;
+        text-align: center;
+    }
+
+    p1{
+        font-size: 18px;
+        font-style: italic;
+        line-height: 1.7px;
+    }
+
+    p2{
+        text-decoration: underline;
+        text-decoration-style: wavy;
+        letter-spacing: 2px;
+    }
+
+    p3{
+        word-spacing: 15px;
+        text-indent: 4px;
+    }
+
+    .div{
+        width: 400px;
+        background-color: hsl(40deg, 45%, 50%);
+    }
+
+    div>h1{
+        text-transform: uppercase;
+        font-weight: bold;
+    }
+    p{
+        line-height: 40px;
+    }
+
+    button{
+        background-color: blue;
+        color: blanchedalmond;
+    }
+    button:hover{
+        color: hsla(240deg, 40%, 10%, 0.6);
+        float: right;
+        justify-content: center;
+        align-items: center;
+
+        
+    }
